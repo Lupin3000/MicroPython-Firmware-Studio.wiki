@@ -41,3 +41,38 @@ Very unsecure, but with Administrator rights, you can allow script execution all
 # Allows all scripts to run, including unsigned or downloaded ones (unsecure)
 > Set-ExecutionPolicy Unrestricted -Force
 ```
+
+## Clone repository
+
+```shell
+# clone repository
+$ git clone https://github.com/Lupin3000/MicroPython-Firmware-Studio.git
+
+# change into cloned root directory
+$ cd MicroPython-Firmware-Studio/
+```
+
+## Create and use Python virtualenv
+
+```shell
+# create Python virtualenv (optional but recommended)
+$ python3 -m venv .venv
+
+# activate Python virtualenv (macOS & Linux)
+$ source venv/bin/activate
+
+# activate Python virtualenv (Windows)
+$ .\.venv\Scripts\activate
+```
+
+## Install Python dependencies
+```shell
+ update pip (optional)
+(.venv) $ pip3 install -U pip
+
+# install required dependencies
+(.venv) $ pip3 install -r requirements.txt
+
+# show packages (optional)
+(.venv) $ pip3 freeze
+```
