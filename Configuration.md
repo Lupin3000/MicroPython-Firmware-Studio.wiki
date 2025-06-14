@@ -15,3 +15,5 @@ The `application_configuration.py` file defines configuration parameters for the
 The `device_configuration.py` file contains constants and settings related to supported MicroPython devices. It defines available devices, their board names, flashing sectors and download url. This information is essential for correctly identifying and interfacing with different MicroPython-compatible hardware during firmware operations.
 
 ## OS Configuration
+
+The `os_configuration.py` file provides supported operating systems. It defines platform-specific constants, such as the operating system name and includes logic to determine the correct paths for devices or resources.
