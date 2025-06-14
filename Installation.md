@@ -67,7 +67,7 @@ $ .\.venv\Scripts\activate
 
 ## Install Python dependencies
 ```shell
- update pip (optional)
+# update pip (optional)
 (.venv) $ pip3 install -U pip
 
 # install required dependencies
