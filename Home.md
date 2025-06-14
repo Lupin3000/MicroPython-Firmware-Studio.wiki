@@ -1,3 +1,4 @@
 Welcome to the MicroPython-Firmware-Studio wiki!
 
-* [Installation](https://github.com/Lupin3000/MicroPython-Firmware-Studio/wiki/Installation) (_macOS, Linux, Windows)
+* [Installation](https://github.com/Lupin3000/MicroPython-Firmware-Studio/wiki/Installation) (_macOS, Linux, Windows_)
+* Configuration
