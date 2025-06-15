@@ -37,7 +37,7 @@ After MicroPython firmware flashing was successful you can use `rshell` to conne
 
 1. Select the microcontroller device (_verify via Chip ID the MCU_)
 2. Select the chip and firmware (_erase the device if other firmware is installed_)
-3. Start flashing the firmware to device 
+3. Start flashing the firmware to device (_wait few seconds till process is done_)
 
 ## Preview
 
