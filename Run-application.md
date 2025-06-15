@@ -33,3 +33,17 @@ After MicroPython firmware flashing was successful you can use `rshell` to conne
 (.venv) $ rshell -p <PORT>
 ```
 
+## Preview
+
+> Preview: macOS
+>
+> ![Screenshot macOS](https://github.com/Lupin3000/MicroPython-Firmware-Studio/blob/main/img/screenshot_macos.jpg)
+
+> Preview: Linux
+> 
+> ![Screenshot Linux](https://github.com/Lupin3000/MicroPython-Firmware-Studio/blob/main/img/screeshot_linux.jpg)
+
+> Preview: Windows
+> 
+> ![Screenshot Windows](https://github.com/Lupin3000/MicroPython-Firmware-Studio/blob/main/img/screenshot_windows.jpg)
+
