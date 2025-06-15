@@ -1,5 +1,7 @@
 ## Update
 
+> If you don't want to use git, you can also download the software as a ZIP file to your system!
+
 ```shell
 # change into cloned root directory
 $ cd MicroPython-Firmware-Studio/
