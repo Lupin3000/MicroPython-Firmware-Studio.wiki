@@ -26,7 +26,7 @@ $ .\.venv\Scripts\activate
 (.venv) $ python3 main.py
 ```
 
-After MicroPython firmware flashing was successful you can use `rshell` to connect.
+After MicroPython firmware flashing was successful you can use `rshell` to connect. Check this [repository](https://github.com/dhylands/rshell) for details about rshell.
 
 ```shell
 # connect to device
