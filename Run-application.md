@@ -1,6 +1,6 @@
 ## Update
 
-> If you don't want to use git, you can also download the software as a ZIP file to your system!
+> If you don't want to use git, you can also download the software as a ZIP file to your system! Please note, that you may need to reconfigure the Python virtualenv.
 
 ```shell
 # change into cloned root directory
