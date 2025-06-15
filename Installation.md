@@ -44,6 +44,8 @@ Very unsecure, but with Administrator rights, you can allow script execution all
 
 ## Clone repository
 
+> If you don't want to use git, you can also download the software as a ZIP file to your system!
+
 ```shell
 # clone repository
 $ git clone https://github.com/Lupin3000/MicroPython-Firmware-Studio.git
